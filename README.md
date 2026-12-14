@@ -19,7 +19,7 @@ This will trigger the backdoor and if all steps in the powershell script succeed
 ## Testing
 The file named as `connect.py` serves the only purpose of gathering the connection, send the command to execute and retrieve it's output. In order to use this script, the `pwntools` library is required, though you can use other tools like **netcat** to connect to the target. In order to specify the target, it is needed to edit the script and idd inside the `HOST` variable the IP address of the target (e.g. "192.168.1.5"). The `PORT` variable isn't necessary to edit unless you plan on chaging the powershell script to connect through another port. When prepared, just execute the command and wait around a minute to obtain the connection (it is really slow because the script has to set the firewall rules before starting the listener).
 
-```python
+```bash
 python3 connect.py
 ```
 
